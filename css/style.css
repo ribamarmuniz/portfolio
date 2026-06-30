@@ -1657,6 +1657,7 @@ textarea:focus-visible {
 }
 
 .project-card {
+    min-width: 0;
     border-radius: var(--radius-lg);
     overflow: hidden;
     transition: var(--transition-slow);
@@ -1789,6 +1790,7 @@ textarea:focus-visible {
     font-size: 1.2rem;
     font-weight: 700;
     color: var(--text-primary);
+    overflow-wrap: anywhere;
 }
 
 .project-subtitle {
@@ -1801,6 +1803,7 @@ textarea:focus-visible {
     color: var(--text-secondary);
     font-size: 0.92rem;
     line-height: 1.7;
+    overflow-wrap: anywhere;
 }
 
 .project-tech {
@@ -1854,6 +1857,7 @@ textarea:focus-visible {
 .project-links {
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
 }
 
 .project-link {
@@ -3366,11 +3370,23 @@ textarea:focus-visible {
 
     .projects-grid {
         grid-template-columns: 1fr;
+        gap: 20px;
     }
 
     .project-card.featured {
         grid-column: span 1;
         display: block;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .project-card.featured .project-image {
+        height: 220px;
+        min-height: 0;
+    }
+
+    .project-card.featured .project-content {
+        justify-content: flex-start;
     }
 
     .bento-grid {
@@ -3488,6 +3504,8 @@ textarea:focus-visible {
     .project-filters {
         justify-content: flex-start;
         overflow-x: auto;
+        width: 100%;
+        max-width: 100%;
         flex-wrap: nowrap;
         padding-bottom: 8px;
         scrollbar-width: none;
@@ -3500,6 +3518,49 @@ textarea:focus-visible {
     .filter-btn {
         flex: 0 0 auto;
         white-space: nowrap;
+    }
+
+    .project-content,
+    .publication-card,
+    .credential-card,
+    .timeline-card,
+    .bento-item {
+        padding: 24px 20px;
+    }
+
+    .project-footer,
+    .project-stats,
+    .project-links {
+        width: 100%;
+    }
+
+    .project-footer {
+        align-items: stretch;
+    }
+
+    .project-links {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .project-link {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .project-tech,
+    .publication-meta,
+    .education-skills,
+    .timeline-tags {
+        gap: 7px;
+    }
+
+    .tech-badge,
+    .publication-meta span,
+    .education-skills span,
+    .tag {
+        max-width: 100%;
+        overflow-wrap: anywhere;
     }
 
     .contact-form {
@@ -3594,8 +3655,16 @@ textarea:focus-visible {
 }
 
 @media (max-width: 480px) {
+    :root {
+        --section-padding: 68px 0;
+    }
+
     .nav-menu {
         width: 100vw;
+    }
+
+    .container {
+        padding: 0 14px;
     }
 
     .hero-cta {
@@ -3606,6 +3675,50 @@ textarea:focus-visible {
     .btn {
         width: 100%;
         justify-content: center;
+    }
+
+    .section-title {
+        font-size: clamp(2rem, 11vw, 2.55rem);
+    }
+
+    .project-card,
+    .publication-card,
+    .credential-card,
+    .github-card,
+    .github-stats-panel,
+    .github-graph,
+    .timeline-card,
+    .bento-item {
+        border-radius: var(--radius);
+    }
+
+    .project-image,
+    .project-card.featured .project-image {
+        height: 190px;
+        min-height: 0;
+    }
+
+    .project-content,
+    .publication-card,
+    .credential-card,
+    .timeline-card,
+    .bento-item {
+        padding: 22px 18px;
+    }
+
+    .project-title,
+    .publication-card h3,
+    .credential-card h3,
+    .timeline-card h3 {
+        font-size: 1.02rem;
+        line-height: 1.35;
+    }
+
+    .project-description,
+    .publication-card p,
+    .credential-card p,
+    .timeline-description {
+        font-size: 0.9rem;
     }
 
     .hero-stats {
@@ -3652,7 +3765,7 @@ textarea:focus-visible {
     }
 
     .project-modal-body {
-        padding: 28px;
+        padding: 24px 18px;
     }
 
     .footer-links {
