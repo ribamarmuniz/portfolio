@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Multiplexador Serial</title>
+  <desc id="desc">Abstract hardware network thumbnail.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.52" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <path d="M0 430 C160 350 260 470 420 390 S700 290 900 355 V600 H0Z" fill="#020617" opacity=".42"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" opacity=".72">
+    <path d="M172 318 H356"/>
+    <path d="M544 318 H728"/>
+    <path d="M450 208 V428"/>
+    <path d="M356 318 L450 208 L544 318 L450 428 Z"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="172" cy="318" r="18" fill="#22c55e"/>
+    <circle cx="356" cy="318" r="18" fill="#38bdf8"/>
+    <circle cx="450" cy="208" r="18" fill="#60a5fa"/>
+    <circle cx="544" cy="318" r="18" fill="#38bdf8"/>
+    <circle cx="728" cy="318" r="18" fill="#22c55e"/>
+    <circle cx="450" cy="428" r="18" fill="#a78bfa"/>
+  </g>
+  <rect x="250" y="72" width="400" height="64" rx="18" fill="#020617" opacity=".54"/>
+  <text x="450" y="113" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">MULTIPLEXADOR SERIAL</text>
+</svg>

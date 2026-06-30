@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">IoT e Redes de Sensores</title>
+  <desc id="desc">IoT network thumbnail.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#052e16"/>
+      <stop offset=".55" stop-color="#065f46"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g stroke="#a7f3d0" stroke-width="5" opacity=".62">
+    <path d="M400 170 L210 300 L320 455 L530 435 L600 265 Z"/>
+    <path d="M210 300 L600 265 M320 455 L400 170 M530 435 L210 300"/>
+  </g>
+  <g fill="#10b981" stroke="#ecfeff" stroke-width="5">
+    <circle cx="400" cy="170" r="34"/>
+    <circle cx="210" cy="300" r="34"/>
+    <circle cx="600" cy="265" r="34"/>
+    <circle cx="320" cy="455" r="34"/>
+    <circle cx="530" cy="435" r="34"/>
+  </g>
+  <text x="400" y="102" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800">IoT SENSORS</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Activity Graph fallback</title>
+  <desc id="desc">Fallback shown when GitHub activity graph cannot load.</desc>
+  <rect width="1000" height="260" rx="24" fill="#0d1117"/>
+  <rect x="1" y="1" width="998" height="258" rx="24" fill="none" stroke="#243244" stroke-width="2"/>
+  <text x="48" y="64" fill="#38bdf8" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800">Activity Graph</text>
+  <path d="M60 190 C160 120 220 170 310 128 S480 88 570 136 S720 210 900 96" fill="none" stroke="#38bdf8" stroke-width="6"/>
+  <g fill="#06b6d4">
+    <circle cx="60" cy="190" r="8"/>
+    <circle cx="310" cy="128" r="8"/>
+    <circle cx="570" cy="136" r="8"/>
+    <circle cx="900" cy="96" r="8"/>
+  </g>
+</svg>

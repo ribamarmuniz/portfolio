@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Top Languages</title>
+  <desc id="desc">Grafico local de linguagens principais.</desc>
+  <rect width="900" height="220" rx="24" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="218" rx="24" fill="none" stroke="#243244" stroke-width="2"/>
+  <text x="48" y="58" fill="#38bdf8" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800">Top Languages</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">
+    <text x="48" y="98" fill="#e2e8f0">JavaScript</text>
+    <rect x="170" y="84" width="430" height="16" rx="8" fill="#1e293b"/>
+    <rect x="170" y="84" width="344" height="16" rx="8" fill="#f7df1e"/>
+    <text x="620" y="98" fill="#94a3b8">40%</text>
+    <text x="48" y="132" fill="#e2e8f0">Python</text>
+    <rect x="170" y="118" width="430" height="16" rx="8" fill="#1e293b"/>
+    <rect x="170" y="118" width="258" height="16" rx="8" fill="#38bdf8"/>
+    <text x="620" y="132" fill="#94a3b8">30%</text>
+    <text x="48" y="166" fill="#e2e8f0">C/C++</text>
+    <rect x="170" y="152" width="430" height="16" rx="8" fill="#1e293b"/>
+    <rect x="170" y="152" width="172" height="16" rx="8" fill="#10b981"/>
+    <text x="620" y="166" fill="#94a3b8">20%</text>
+    <text x="48" y="200" fill="#e2e8f0">HDL / CSS</text>
+    <rect x="170" y="186" width="430" height="16" rx="8" fill="#1e293b"/>
+    <rect x="170" y="186" width="86" height="16" rx="8" fill="#8b5cf6"/>
+    <text x="620" y="200" fill="#94a3b8">10%</text>
+  </g>
+</svg>

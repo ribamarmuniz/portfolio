@@ -1,0 +1,16 @@
+{
+  "name": "José Ribamar | Portfólio",
+  "short_name": "JRM Portfolio",
+  "description": "Portfólio profissional de José Ribamar em engenharia, sistemas embarcados, IoT, FPGA, robótica e software.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

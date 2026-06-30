@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Data Science</title>
+  <desc id="desc">Data science chart thumbnail.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset=".55" stop-color="#7c2d12"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g fill="#020617" opacity=".38">
+    <rect x="100" y="120" width="600" height="360" rx="30"/>
+  </g>
+  <g fill="none" stroke="#fed7aa" stroke-width="5" opacity=".7">
+    <path d="M150 420 H650"/>
+    <path d="M150 420 V170"/>
+    <path d="M175 390 C250 300 290 352 340 270 S470 215 520 260 S600 290 640 190"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="175" cy="390" r="11"/>
+    <circle cx="340" cy="270" r="11"/>
+    <circle cx="520" cy="260" r="11"/>
+    <circle cx="640" cy="190" r="11"/>
+  </g>
+  <text x="400" y="535" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">DATA SCIENCE</text>
+</svg>

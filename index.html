@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="José Ribamar - Engenheiro de Computação especializado em Sistemas Embarcados, IoT, FPGA e Desenvolvimento de Software">
+    <meta name="keywords" content="Sistemas Embarcados, IoT, FPGA, Microeletrônica, Robótica, Front-End, Automação, Engenharia">
+    <meta name="author" content="José Ribamar Cerqueira Muniz">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#3B82F6">
+    <meta name="color-scheme" content="dark light">
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website">
+    <meta property="og:url"         content="https://ribamarmuniz.dev/">
+    <meta property="og:title"       content="José Ribamar | Engenharia da Computação & Sistemas Embarcados">
+    <meta property="og:description" content="Portfólio profissional de José Ribamar — Especialista em Sistemas Embarcados, IoT, FPGA e Desenvolvimento de Software">
+    <meta property="og:image"       content="https://ribamarmuniz.dev/assets/og-image.svg">
+
+    <!-- Twitter -->
+    <meta name="twitter:card"        content="summary_large_image">
+    <meta name="twitter:title"       content="José Ribamar | Engenharia da Computação">
+    <meta name="twitter:description" content="Especialista em Sistemas Embarcados, IoT, FPGA e Desenvolvimento de Software">
+    <meta name="twitter:image"       content="https://ribamarmuniz.dev/assets/og-image.svg">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "José Ribamar Cerqueira Muniz",
+        "jobTitle": "Engenheiro de Computação e Sistemas",
+        "email": "ribamarcmuniz@gmail.com",
+        "url": "https://ribamarmuniz.dev",
+        "sameAs": [
+            "https://linkedin.com/in/ribamarmuniz",
+            "https://github.com/ribamarmuniz",
+            "http://lattes.cnpq.br/6040082633709338"
+        ]
+    }
+    </script>
+
+    <title>José Ribamar | Engenharia da Computação & Sistemas Embarcados</title>
+
+    <link rel="canonical" href="https://ribamarmuniz.dev/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#home" class="skip-link">Pular para o conteúdo</a>
+
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="loader">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+            </div>
+            <p class="loading-text">Carregando<span class="dots"></span></p>
+        </div>
+    </div>
+
+    <!-- CURSOR -->
+    <div class="custom-cursor"   id="custom-cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- ACCESSIBILITY CONTROLS -->
+    <div class="floating-controls" aria-label="Preferências de visualização">
+        <button class="theme-toggle control-toggle" id="theme-toggle" type="button" aria-label="Alternar tema" data-tooltip="Tema">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="contrast-toggle control-toggle" id="contrast-toggle" type="button" aria-label="Ativar alto contraste" aria-pressed="false" data-tooltip="Alto contraste">
+            <i class="fas fa-circle-half-stroke"></i>
+        </button>
+        <button class="language-toggle control-toggle" id="language-toggle" type="button" aria-label="Switch language to English" aria-pressed="false" data-tooltip="English">
+            EN
+        </button>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-mark">JRM</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home"       class="nav-link active">Início</a></li>
+                <li><a href="#about"      class="nav-link">Sobre</a></li>
+                <li><a href="#experience" class="nav-link">Experiência</a></li>
+                <li><a href="#projects"   class="nav-link">Projetos</a></li>
+                <li><a href="#skills"     class="nav-link">Skills</a></li>
+                <li><a href="#github"     class="nav-link">GitHub</a></li>
+                <li><a href="#credentials" class="nav-link">Certificados</a></li>
+                <li><a href="#publications" class="nav-link">Publicações</a></li>
+                <li><a href="#contact"    class="nav-link">Contato</a></li>
+            </ul>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="grid-background"></div>
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+
+                <div class="hero-badge" data-aos="fade-up">
+                    <span class="badge-text">Bem-vindo ao meu portfólio</span>
+                </div>
+
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                    Olá, sou
+                    <span class="gradient-text">José Ribamar</span>
+                </h1>
+
+                <h2 class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                    <span class="typed-text"></span>
+                    <span class="cursor-blink">|</span>
+                </h2>
+
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+                    Engenheiro de Computação e Sistemas, sendo especialista em
+                    <strong>Sistemas Embarcados</strong>, <strong>IoT</strong>,
+                    <strong>FPGA</strong>, <strong>Microeletrônica</strong>,
+                    <strong>Robótica</strong> e
+                    <strong>Desenvolvimento Front-end</strong>.
+                    Transformando hardware e software em soluções reais.
+                </p>
+
+                <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#projects" class="btn btn-primary magnetic">
+                        <i class="fas fa-code"></i>
+                        Ver Projetos
+                    </a>
+                    <a href="#contact" class="btn btn-secondary magnetic">
+                        <i class="fas fa-envelope"></i>
+                        Entrar em Contato
+                    </a>
+                </div>
+
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="480">0</div>
+                        <div class="stat-label">Horas de Residência</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="15">0</div>
+                        <div class="stat-label">Projetos Realizados</div>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="4">0</div>
+                        <div class="stat-label">Publicações</div>
+                    </div>
+                </div>
+
+                <div class="hero-social" data-aos="fade-up" data-aos-delay="600">
+                    <a href="https://linkedin.com/in/ribamarmuniz" target="_blank" rel="noopener" class="social-link magnetic" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/ribamarmuniz" target="_blank" rel="noopener" class="social-link magnetic" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:ribamarcmuniz@gmail.com" class="social-link magnetic" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="http://lattes.cnpq.br/6040082633709338" target="_blank" rel="noopener" class="social-link magnetic" aria-label="Lattes">
+                        <i class="fas fa-graduation-cap"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="300">
+                <div class="visual-container">
+                    <div class="floating-card card-1 glass-card">
+                        <i class="fas fa-microchip"></i>
+                        <span>Sistemas Embarcados</span>
+                    </div>
+                    <div class="floating-card card-2 glass-card">
+                        <i class="fas fa-brain"></i>
+                        <span>FPGA & HDL</span>
+                    </div>
+                    <div class="floating-card card-3 glass-card">
+                        <i class="fas fa-wifi"></i>
+                        <span>IoT & Automação</span>
+                    </div>
+                    <div class="floating-card card-4 glass-card">
+                        <i class="fas fa-code"></i>
+                        <span>Dev de Software</span>
+                    </div>
+                    <div class="central-orb">
+                        <div class="orb-ring ring-1"></div>
+                        <div class="orb-ring ring-2"></div>
+                        <div class="orb-ring ring-3"></div>
+                        <div class="orb-core">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-user"></i> Conheça mais</span>
+                <h2 class="section-title">Sobre Mim</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Visando transformar ideias em soluções tecnológicas reais</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="text-block glass-card">
+                        <div class="text-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div>
+                            <h3>Formação</h3>
+                            <p>Graduando em <strong>Engenharia da Computação e Sistemas</strong>, com formação técnica em Tecnologia da Informação. Trajetória construída na integração entre hardware, software e engenharia aplicada.</p>
+                        </div>
+                    </div>
+
+                    <div class="text-block glass-card">
+                        <div class="text-icon"><i class="fas fa-rocket"></i></div>
+                        <div>
+                            <h3>Especialização</h3>
+                            <p>Pós graduando em <strong>Microeletrônica para Front-End Digital</strong> pelo Programa <strong>CI Digital (UEMA/SOFTEX/MCTI)</strong>, um dos mais seletivos do MCTI no Brasil.</p>
+                        </div>
+                    </div>
+
+                    <div class="text-block glass-card">
+                        <div class="text-icon"><i class="fas fa-lightbulb"></i></div>
+                        <div>
+                            <h3>Experiência Aplicada</h3>
+                            <p>Concluí o <strong>EmbarcaTech</strong> com 480 horas de residência tecnológica em Sistemas Embarcados e FPGA, com projeto aplicado em parceria com a <strong>Equatorial Energia</strong> na infraestrutura elétrica real do Maranhão.</p>
+                        </div>
+                    </div>
+
+                    <div class="achievements-grid">
+                        <div class="achievement-item glass-card">
+                            <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+                            <h4>Competições</h4>
+                            <p>Estaduais, Nacionais e Internacionais</p>
+                        </div>
+                        <div class="achievement-item glass-card">
+                            <div class="achievement-icon"><i class="fas fa-book"></i></div>
+                            <h4>Publicações</h4>
+                            <p>Capítulos acadêmicos e patente</p>
+                        </div>
+                        <div class="achievement-item glass-card">
+                            <div class="achievement-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <h4>Ensino</h4>
+                            <p>Instrutor de Robótica Educacional</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual" data-aos="fade-left">
+                    <div class="profile-card glass-card">
+                        <div class="profile-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="status-indicator">
+                                <span class="status-dot"></span>
+                                Disponível para projetos
+                            </div>
+                        </div>
+
+                        <div class="profile-info">
+                            <h3>José Ribamar Cerqueira Muniz</h3>
+                            <p class="profile-role">Engenheiro de Computação e Sistemas</p>
+                            <p class="profile-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                São Luís, Maranhão — Brasil
+                            </p>
+                        </div>
+
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <div class="stat-value" data-counter="480">0</div>
+                                <div class="stat-text">Horas</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value" data-counter="2">0</div>
+                                <div class="stat-text">Programas MCTI</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value" data-counter="3">0</div>
+                                <div class="stat-text">Níveis</div>
+                            </div>
+                        </div>
+
+                        <!-- CV: sem botão de download — convida ao contato -->
+                        <div class="profile-cv-note">
+                            <i class="fas fa-file-alt"></i>
+                            <div>
+                                <p>Interessado no meu currículo?</p>
+                                <a href="#contact" class="cv-contact-link">Entre em contato e solicite →</a>
+                            </div>
+                        </div>
+
+                        <div class="profile-actions">
+                            <a href="#contact" class="btn btn-primary btn-block magnetic">
+                                <i class="fas fa-envelope"></i>
+                                Entrar em Contato
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience section" id="experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-briefcase"></i> Trajetória</span>
+                <h2 class="section-title">Experiência Profissional</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="timeline-horizontal">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker"><div class="marker-dot"></div></div>
+                    <div class="timeline-card glass-card">
+                        <div class="card-header">
+                            <div class="timeline-icon"><i class="fas fa-robot"></i></div>
+                            <span class="timeline-date">Atual</span>
+                        </div>
+                        <h3>Instrutor de Robótica & Sistemas Embarcados</h3>
+                        <p class="timeline-company">Educação Tecnológica</p>
+                        <p class="timeline-description">Formação de equipes para competições tecnológicas em níveis estadual, nacional e internacional. Conquistas em pódios nacionais e classificação para torneio mundial.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">Robótica</span>
+                            <span class="tag">Arduino</span>
+                            <span class="tag">C++</span>
+                            <span class="tag">Ensino</span>
+                            <span class="tag">Competições</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-marker"><div class="marker-dot"></div></div>
+                    <div class="timeline-card glass-card">
+                        <div class="card-header">
+                            <div class="timeline-icon"><i class="fas fa-bolt"></i></div>
+                            <span class="timeline-date">480h</span>
+                        </div>
+                        <h3>Projeto Multiplexador Serial</h3>
+                        <p class="timeline-company">EmbarcaTech · Equatorial Energia</p>
+                        <p class="timeline-description">Desenvolvimento aplicado de solução para comunicação simultânea em religadores da rede elétrica do Maranhão, integrando sistemas embarcados, GPRS, DNP3 e configuração remota.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">Sistemas Embarcados</span>
+                            <span class="tag">IoT</span>
+                            <span class="tag">GPRS</span>
+                            <span class="tag">DNP3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-marker"><div class="marker-dot"></div></div>
+                    <div class="timeline-card glass-card">
+                        <div class="card-header">
+                            <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
+                            <span class="timeline-date">1a 7m</span>
+                        </div>
+                        <h3>Desenvolvedor Front-End</h3>
+                        <p class="timeline-company">TCE-MA</p>
+                        <p class="timeline-description">Desenvolvimento de sistemas e interfaces digitais para o setor público estadual. Foco em React.js, componentes reutilizáveis e experiência do usuário.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">React.js</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">Git</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-marker"><div class="marker-dot"></div></div>
+                    <div class="timeline-card glass-card">
+                        <div class="card-header">
+                            <div class="timeline-icon"><i class="fas fa-tools"></i></div>
+                            <span class="timeline-date">Estágio</span>
+                        </div>
+                        <h3>Suporte Técnico</h3>
+                        <p class="timeline-company">UEMA</p>
+                        <p class="timeline-description">Infraestrutura de TI, manutenção de equipamentos e atendimento a usuários institucionais.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">Infraestrutura</span>
+                            <span class="tag">Suporte</span>
+                            <span class="tag">Hardware</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-code"></i> Portfólio</span>
+                <h2 class="section-title">Projetos em Destaque</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Soluções reais que integram hardware, software e engenharia aplicada</p>
+            </div>
+
+            <div class="project-filters" data-aos="fade-up">
+                <button class="filter-btn active magnetic" data-filter="all"><i class="fas fa-th"></i> Todos</button>
+                <button class="filter-btn magnetic" data-filter="hardware"><i class="fas fa-microchip"></i> Hardware</button>
+                <button class="filter-btn magnetic" data-filter="software"><i class="fas fa-laptop-code"></i> Software</button>
+                <button class="filter-btn magnetic" data-filter="iot"><i class="fas fa-wifi"></i> IoT</button>
+                <button class="filter-btn magnetic" data-filter="robotics"><i class="fas fa-robot"></i> Robótica</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card featured glass-card" data-category="hardware iot" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="assets/project-multiplexador.svg" alt="Multiplexador Serial" decoding="async">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <button type="button" class="overlay-btn magnetic project-details-trigger" title="Ver detalhes" aria-label="Ver detalhes do projeto"><i class="fas fa-eye"></i></button>
+                                <a href="#" class="overlay-btn magnetic project-repo-link" title="Repositório em breve" aria-label="Repositório em breve"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-badge"><i class="fas fa-star"></i> Destaque</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Multiplexador Serial para Religadores</h3>
+                        <p class="project-subtitle">EmbarcaTech · Equatorial Energia</p>
+                        <p class="project-description">Solução embarcada aplicada à rede elétrica do Maranhão para permitir configuração remota de religadores, integrando GPRS, DNP3 e multiplexação serial sem interromper a supervisão.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">C</span>
+                            <span class="tech-badge">Microcontroladores</span>
+                            <span class="tech-badge">FPGA</span>
+                            <span class="tech-badge">GPRS</span>
+                            <span class="tech-badge">DNP3</span>
+                            <span class="tech-badge">IoT</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-stats">
+                                <span><i class="fas fa-clock"></i> 480h</span>
+                                <span><i class="fas fa-industry"></i> Industrial</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link magnetic project-repo-link"><i class="fab fa-github"></i> Código</a>
+                                <button type="button" class="project-link magnetic project-details-trigger"><i class="fas fa-external-link-alt"></i> Detalhes</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-category="hardware" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="assets/project-fpga.svg" alt="FPGA Design" decoding="async">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <button type="button" class="overlay-btn magnetic project-details-trigger" title="Ver detalhes" aria-label="Ver detalhes do projeto"><i class="fas fa-eye"></i></button>
+                                <a href="#" class="overlay-btn magnetic project-repo-link" title="Repositório em breve" aria-label="Repositório em breve"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">FPGA Digital Design Labs</h3>
+                        <p class="project-subtitle">CI Digital · UEMA</p>
+                        <p class="project-description">Projetos orientados em VHDL e Verilog para transformar especificações digitais em módulos verificáveis, com foco em síntese, simulação e validação em FPGA.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">VHDL</span>
+                            <span class="tech-badge">Verilog</span>
+                            <span class="tech-badge">FPGA</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-stats"><span><i class="fas fa-microchip"></i> Hardware</span></div>
+                            <div class="project-links">
+                                <a href="#" class="project-link magnetic project-repo-link"><i class="fab fa-github"></i> Código</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-category="robotics" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="assets/project-robotica.svg" alt="Robótica" decoding="async">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <button type="button" class="overlay-btn magnetic project-details-trigger" title="Ver detalhes" aria-label="Ver detalhes do projeto"><i class="fas fa-eye"></i></button>
+                                <a href="#" class="overlay-btn magnetic project-repo-link" title="Repositório em breve" aria-label="Repositório em breve"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-badge success"><i class="fas fa-trophy"></i> Premiado</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Robótica Educacional</h3>
+                        <p class="project-subtitle">Competições Nacionais e Internacionais</p>
+                        <p class="project-description">Formação de alunos em lógica, programação e robótica aplicada, com Arduino, sensores e sistemas embarcados usados em equipes premiadas em competições nacionais.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Arduino</span>
+                            <span class="tech-badge">C++</span>
+                            <span class="tech-badge">Sensores</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-stats"><span><i class="fas fa-trophy"></i> 3 Níveis</span></div>
+                            <div class="project-links">
+                                <a href="#" class="project-link magnetic project-repo-link"><i class="fab fa-github"></i> Código</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-category="iot" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="assets/project-iot.svg" alt="IoT" decoding="async">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <button type="button" class="overlay-btn magnetic project-details-trigger" title="Ver detalhes" aria-label="Ver detalhes do projeto"><i class="fas fa-eye"></i></button>
+                                <a href="#" class="overlay-btn magnetic project-repo-link" title="Repositório em breve" aria-label="Repositório em breve"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">IoT & Redes de Sensores</h3>
+                        <p class="project-subtitle">Sistemas de Monitoramento</p>
+                        <p class="project-description">Soluções IoT para coleta, comunicação e visualização de dados de sensores, conectando dispositivos embarcados, protocolos sem fio e dashboards de monitoramento.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">C</span>
+                            <span class="tech-badge">MQTT</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-stats"><span><i class="fas fa-wifi"></i> Wireless</span></div>
+                            <div class="project-links">
+                                <a href="#" class="project-link magnetic project-repo-link"><i class="fab fa-github"></i> Código</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-category="software" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="assets/project-frontend.svg" alt="Frontend" decoding="async">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <button type="button" class="overlay-btn magnetic project-details-trigger" title="Ver detalhes" aria-label="Ver detalhes do projeto"><i class="fas fa-eye"></i></button>
+                                <a href="#" class="overlay-btn magnetic project-repo-link" title="Repositório em breve" aria-label="Repositório em breve"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Frontend React Portfolio</h3>
+                        <p class="project-subtitle">Desenvolvimento Web</p>
+                        <p class="project-description">Interface web responsiva para apresentação profissional, com foco em performance, acessibilidade, integração com GitHub e experiência consistente em mobile e desktop.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React.js</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">CSS3</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-stats"><span><i class="fas fa-desktop"></i> Web</span></div>
+                            <div class="project-links">
+                                <a href="#" class="project-link magnetic project-repo-link"><i class="fab fa-github"></i> Código</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-category="software" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="assets/project-data-science.svg" alt="Data Science" decoding="async">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <button type="button" class="overlay-btn magnetic project-details-trigger" title="Ver detalhes" aria-label="Ver detalhes do projeto"><i class="fas fa-eye"></i></button>
+                                <a href="#" class="overlay-btn magnetic project-repo-link" title="Repositório em breve" aria-label="Repositório em breve"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Data Science & IA</h3>
+                        <p class="project-subtitle">Análise e Machine Learning</p>
+                        <p class="project-description">Base técnica em Python, análise de dados e visualização para transformar dados em indicadores, dashboards e apoio à tomada de decisão em projetos técnicos.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Pandas</span>
+                            <span class="tech-badge">Power BI</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-stats"><span><i class="fas fa-chart-line"></i> Analytics</span></div>
+                            <div class="project-links">
+                                <a href="#" class="project-link magnetic project-repo-link"><i class="fab fa-github"></i> Código</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-cta" data-aos="fade-up">
+                <a href="https://github.com/ribamarmuniz" target="_blank" class="btn btn-outline magnetic">
+                    <i class="fab fa-github"></i>
+                    Ver Todos os Projetos no GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-tools"></i> Tecnologias</span>
+                <h2 class="section-title">Competências Técnicas</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Stack completo de hardware, software e ferramentas que domino</p>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-item large glass-card" data-aos="fade-up">
+                    <div class="bento-header">
+                        <h3><i class="fas fa-chart-area"></i> Tech Stack Radar</h3>
+                    </div>
+                    <div class="tech-radar">
+                        <canvas id="techRadarChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="bento-item glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bento-header">
+                        <div class="bento-icon"><i class="fas fa-microchip"></i></div>
+                        <h3>Hardware & Embarcados</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-badge"><i class="fab fa-cuttlefish"></i><span>C</span><div class="skill-level" style="--level:95%"></div></div>
+                        <div class="skill-badge"><i class="fab fa-cuttlefish"></i><span>C++</span><div class="skill-level" style="--level:90%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-microchip"></i><span>Microcontroladores</span><div class="skill-level" style="--level:92%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-robot"></i><span>Arduino</span><div class="skill-level" style="--level:95%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-microchip"></i><span>RP2040</span><div class="skill-level" style="--level:88%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-bolt"></i><span>Eletrônica</span><div class="skill-level" style="--level:90%"></div></div>
+                    </div>
+                </div>
+
+                <div class="bento-item glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bento-header">
+                        <div class="bento-icon"><i class="fas fa-brain"></i></div>
+                        <h3>FPGA & Microeletrônica</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-badge"><i class="fas fa-code"></i><span>VHDL</span><div class="skill-level" style="--level:85%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-code"></i><span>Verilog</span><div class="skill-level" style="--level:82%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-microchip"></i><span>FPGA Design</span><div class="skill-level" style="--level:88%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-project-diagram"></i><span>Lógica Digital</span><div class="skill-level" style="--level:93%"></div></div>
+                    </div>
+                </div>
+
+                <div class="bento-item glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bento-header">
+                        <div class="bento-icon"><i class="fas fa-wifi"></i></div>
+                        <h3>IoT & Automação</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-badge"><i class="fas fa-network-wired"></i><span>Redes de Sensores</span><div class="skill-level" style="--level:90%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-signal"></i><span>GPRS</span><div class="skill-level" style="--level:87%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-exchange-alt"></i><span>DNP3</span><div class="skill-level" style="--level:85%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-industry"></i><span>Automação Industrial</span><div class="skill-level" style="--level:88%"></div></div>
+                    </div>
+                </div>
+
+                <div class="bento-item glass-card" data-aos="fade-up">
+                    <div class="bento-header">
+                        <div class="bento-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Web & Front-End</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-badge"><i class="fab fa-react"></i><span>React.js</span><div class="skill-level" style="--level:88%"></div></div>
+                        <div class="skill-badge"><i class="fab fa-js"></i><span>JavaScript</span><div class="skill-level" style="--level:92%"></div></div>
+                        <div class="skill-badge"><i class="fab fa-html5"></i><span>HTML5</span><div class="skill-level" style="--level:95%"></div></div>
+                        <div class="skill-badge"><i class="fab fa-css3-alt"></i><span>CSS3</span><div class="skill-level" style="--level:93%"></div></div>
+                    </div>
+                </div>
+
+                <div class="bento-item glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bento-header">
+                        <div class="bento-icon"><i class="fas fa-chart-bar"></i></div>
+                        <h3>Dados & IA</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-badge"><i class="fab fa-python"></i><span>Python</span><div class="skill-level" style="--level:90%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-database"></i><span>Data Science</span><div class="skill-level" style="--level:85%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-chart-pie"></i><span>Power BI</span><div class="skill-level" style="--level:88%"></div></div>
+                        <div class="skill-badge"><i class="fas fa-eye"></i><span>Visão Computacional</span><div class="skill-level" style="--level:82%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GITHUB -->
+    <section class="github-stats section" id="github">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fab fa-github"></i> Código</span>
+                <h2 class="section-title">GitHub Activity</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Minhas contribuições e estatísticas de desenvolvimento</p>
+            </div>
+
+            <div class="github-grid">
+                <div class="github-card glass-card" data-aos="fade-up">
+                    <div class="card-icon"><i class="fas fa-folder"></i></div>
+                    <div class="card-number" id="github-repos">—</div>
+                    <div class="card-label">Repositórios</div>
+                </div>
+                <div class="github-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon"><i class="fas fa-star"></i></div>
+                    <div class="card-number" id="github-stars">—</div>
+                    <div class="card-label">Stars</div>
+                </div>
+                <div class="github-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon"><i class="fas fa-code-branch"></i></div>
+                    <div class="card-number" id="github-forks">—</div>
+                    <div class="card-label">Forks</div>
+                </div>
+                <div class="github-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon"><i class="fas fa-users"></i></div>
+                    <div class="card-number" id="github-followers">—</div>
+                    <div class="card-label">Seguidores</div>
+                </div>
+
+                <div class="github-stats-panel glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="github-panel-header">
+                        <h3>Top Languages</h3>
+                        <span>Repositórios públicos</span>
+                    </div>
+                    <div class="language-list" id="github-languages">
+                        <div class="github-loading">Calculando linguagens...</div>
+                    </div>
+                </div>
+                <div class="github-graph glass-card" data-aos="fade-up">
+                    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ribamarmuniz&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=1d4ed8&point=06b6d4&hide_border=true" data-fallback="assets/github-activity-fallback.svg" alt="Activity Graph" decoding="async">
+                </div>
+            </div>
+
+            <div class="github-cta" data-aos="fade-up">
+                <a href="https://github.com/ribamarmuniz" target="_blank" class="btn btn-primary magnetic">
+                    <i class="fab fa-github"></i> Visitar GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-graduation-cap"></i> Formação</span>
+                <h2 class="section-title">Educação & Programas</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="education-grid">
+                <div class="education-card glass-card" data-aos="fade-up">
+                    <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="education-badge">Em andamento</div>
+                    <h3>Engenharia da Computação e Sistemas</h3>
+                    <p class="education-institution">Graduação</p>
+                    <div class="education-skills"><span>Hardware</span><span>Software</span><span>Redes</span></div>
+                </div>
+
+                <div class="education-card glass-card featured" data-aos="fade-up" data-aos-delay="100">
+                    <div class="education-icon"><i class="fas fa-microchip"></i></div>
+                    <div class="education-badge highlight">Em andamento</div>
+                    <h3>Especialização em Microeletrônica para Front-End Digital</h3>
+                    <p class="education-institution">CI Digital · UEMA / SOFTEX / MCTI</p>
+                    <div class="education-skills"><span>VHDL</span><span>Verilog</span><span>ASIC</span></div>
+                </div>
+
+                <div class="education-card glass-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="education-icon"><i class="fas fa-bolt"></i></div>
+                    <div class="education-badge success">Concluído</div>
+                    <h3>Residência em Sistemas Embarcados e FPGA</h3>
+                    <p class="education-institution">EmbarcaTech · IFMA / SOFTEX / MCTI · 480h</p>
+                    <div class="education-skills"><span>Embarcados</span><span>FPGA</span><span>IoT</span></div>
+                </div>
+
+                <div class="education-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="education-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="education-badge success">Concluído</div>
+                    <h3>Técnico em Tecnologia da Informação</h3>
+                    <p class="education-institution">Ensino Médio Técnico</p>
+                    <div class="education-skills"><span>Redes</span><span>Programação</span><span>Suporte</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CREDENTIALS -->
+    <section class="credentials section" id="credentials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-certificate"></i> Credenciais</span>
+                <h2 class="section-title">Certificados & Registros</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Formações, programas e registros que sustentam minha atuação técnica</p>
+            </div>
+
+            <div class="credentials-grid">
+                <div class="credential-card glass-card" data-aos="fade-up">
+                    <div class="credential-icon"><i class="fas fa-bolt"></i></div>
+                    <span class="credential-status">Concluído</span>
+                    <h3>Residência EmbarcaTech</h3>
+                    <p>480 horas em Sistemas Embarcados e FPGA, com projeto aplicado em parceria com a Equatorial Energia.</p>
+                </div>
+
+                <div class="credential-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="credential-icon"><i class="fas fa-microchip"></i></div>
+                    <span class="credential-status progress">Em andamento</span>
+                    <h3>Microeletrônica Digital</h3>
+                    <p>Especialização com foco em front-end digital, HDL, lógica digital e fluxo de desenvolvimento de circuitos integrados.</p>
+                </div>
+
+                <div class="credential-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="credential-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <span class="credential-status">Registro acadêmico</span>
+                    <h3>Currículo Lattes</h3>
+                    <p>Registro público de trajetória acadêmica, formação e atividades técnicas.</p>
+                    <a href="http://lattes.cnpq.br/6040082633709338" target="_blank" class="credential-link magnetic">Ver Lattes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="publications section" id="publications">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-book-open"></i> Pesquisa</span>
+                <h2 class="section-title">Publicações & Patentes</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Trabalhos acadêmicos, registros e produções técnicas ligados à minha atuação em engenharia</p>
+            </div>
+
+            <div class="publications-grid">
+                <article class="publication-card glass-card" data-aos="fade-up">
+                    <div class="publication-icon"><i class="fas fa-file-lines"></i></div>
+                    <span class="publication-status">Artigo técnico</span>
+                    <h3>Multiplexador Serial para Comunicações Simultâneas</h3>
+                    <p class="publication-date">EmbarcaTech · IFMA / SOFTEX / MCTI</p>
+                    <p>Artigo desenvolvido no contexto da residência EmbarcaTech, apresentando uma solução embarcada para reduzir deslocamentos técnicos e permitir comutação remota entre canais seriais em religadores da rede elétrica.</p>
+                    <div class="publication-meta">
+                        <span><i class="fas fa-microchip"></i> Sistemas Embarcados</span>
+                        <span><i class="fas fa-bolt"></i> Automação elétrica</span>
+                    </div>
+                </article>
+
+                <article class="publication-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="publication-icon"><i class="fas fa-seedling"></i></div>
+                    <span class="publication-status">Capítulo publicado</span>
+                    <h3>Desenvolvimento de uma Ferramenta para Auxílio no Processamento de Descascamento e Quebra do Coco Babaçu</h3>
+                    <p class="publication-date">AYA Editora · 31 de out de 2024</p>
+                    <p>Projeto de modelagem, simulação e construção que resultou em três modelos de ferramenta para apoiar o processamento do coco babaçu, buscando mais segurança, ergonomia e produtividade no trabalho manual.</p>
+                    <div class="publication-meta">
+                        <span><i class="fas fa-screwdriver-wrench"></i> Projeto mecânico</span>
+                        <span><i class="fas fa-user-shield"></i> Ergonomia</span>
+                    </div>
+                    <a href="https://ayaeditora.com.br/wp-content/plugins/pdf-viewer-for-elementor/assets/pdfjs/web/viewer.html?file=https://ayaeditora.com.br/livros/L734.pdf&embedded=true#p27" target="_blank" class="publication-link magnetic">Ver DOI / publicação</a>
+                </article>
+
+                <article class="publication-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="publication-icon"><i class="fas fa-tower-broadcast"></i></div>
+                    <span class="publication-status">Capítulo publicado</span>
+                    <h3>Desenvolvimento de Front-End e Back-End para Nós Sensores sem Fio</h3>
+                    <p class="publication-date">Atena Editora · 8 de dez de 2023</p>
+                    <p>Solução offline com ESP32 para coletar, armazenar e visualizar dados ambientais de sensores em formato gráfico e CSV, usando alimentação solar e acesso local por computador ou dispositivo móvel.</p>
+                    <div class="publication-meta">
+                        <span><i class="fas fa-wifi"></i> Redes de sensores</span>
+                        <span><i class="fas fa-chart-line"></i> Dashboard</span>
+                    </div>
+                    <a href="https://atenaeditora.com.br/catalogo/post/desenvolvimento-de-front-end-e-back-end-para-nos-sensores-sem-fio" target="_blank" class="publication-link magnetic">Ver capítulo</a>
+                </article>
+
+                <article class="publication-card glass-card" data-aos="fade-up">
+                    <div class="publication-icon"><i class="fas fa-shield-halved"></i></div>
+                    <span class="publication-status">Capítulo publicado</span>
+                    <h3>Avaliação de Ferramentas de Segurança para Rede de Sensores sem Fio</h3>
+                    <p class="publication-date">AYA Editora</p>
+                    <p>Avaliação aplicada de criptografia AES, protocolo CCM e esteganografia para proteger dados em redes de sensores sem fio, equilibrando confidencialidade e eficiência em dispositivos embarcados.</p>
+                    <div class="publication-meta">
+                        <span><i class="fas fa-lock"></i> Segurança</span>
+                        <span><i class="fas fa-network-wired"></i> WSN</span>
+                    </div>
+                    <a href="https://ayaeditora.com.br/wp-content/plugins/pdf-viewer-for-elementor/assets/pdfjs/web/viewer.html?file=https://ayaeditora.com.br/livros/L734.pdf&embedded=true#p38" target="_blank" class="publication-link magnetic">Ver DOI / publicação</a>
+                </article>
+
+                <article class="publication-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="publication-icon"><i class="fas fa-lightbulb"></i></div>
+                    <span class="publication-status progress">Patente vinculada</span>
+                    <h3>Ferramenta para Descascamento e Quebra do Coco Babaçu</h3>
+                    <p>Registro de propriedade intelectual vinculado à ferramenta do coco babaçu, reforçando o potencial aplicado do projeto em segurança, ergonomia e produtividade no manejo do fruto.</p>
+                    <div class="publication-meta">
+                        <span><i class="fas fa-shield-halved"></i> Propriedade intelectual</span>
+                        <span><i class="fas fa-screwdriver-wrench"></i> Ferramenta aplicada</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-envelope"></i> Entre em contato</span>
+                <h2 class="section-title">Vamos Trabalhar Juntos?</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Estou aberto a oportunidades, colaborações e novos projetos.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <a href="mailto:ribamarcmuniz@gmail.com" class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="info-content">
+                            <h4>E-mail</h4>
+                            <p>ribamarcmuniz@gmail.com</p>
+                        </div>
+                    </a>
+                    <button type="button" class="copy-email-btn magnetic" data-copy="ribamarcmuniz@gmail.com">
+                        <i class="fas fa-copy"></i>
+                        Copiar e-mail
+                    </button>
+
+                    <a href="https://www.google.com/maps/search/S%C3%A3o+Lu%C3%ADs,+Maranh%C3%A3o,+Brasil" target="_blank" class="info-card glass-card">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-content">
+                            <h4>Localização</h4>
+                            <p>São Luís, Maranhão — Brasil</p>
+                        </div>
+                    </a>
+
+                    <a href="https://linkedin.com/in/ribamarmuniz" target="_blank" class="info-card glass-card">
+                        <div class="info-icon"><i class="fab fa-linkedin"></i></div>
+                        <div class="info-content">
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/ribamarmuniz</p>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/ribamarmuniz" target="_blank" class="info-card glass-card">
+                        <div class="info-icon"><i class="fab fa-github"></i></div>
+                        <div class="info-content">
+                            <h4>GitHub</h4>
+                            <p>github.com/ribamarmuniz</p>
+                        </div>
+                    </a>
+
+                    <!-- CV: somente via contato -->
+                    <div class="cv-request-card glass-card">
+                        <div class="cv-request-icon"><i class="fas fa-file-alt"></i></div>
+                        <div class="cv-request-content">
+                            <h4>Quer meu Currículo?</h4>
+                            <p>Entre em contato pelo formulário ao lado ou diretamente pelo e-mail ou LinkedIn. Será um prazer compartilhar.</p>
+                            <a href="mailto:ribamarcmuniz@gmail.com?subject=Solicitação de Currículo" class="cv-mailto magnetic">
+                                <i class="fas fa-paper-plane"></i>
+                                Solicitar por e-mail
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Redes Sociais</h4>
+                        <div class="social-grid">
+                            <a href="https://linkedin.com/in/ribamarmuniz" target="_blank" class="social-btn magnetic"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+                            <a href="https://github.com/ribamarmuniz" target="_blank" class="social-btn magnetic"><i class="fab fa-github"></i><span>GitHub</span></a>
+                            <a href="mailto:ribamarcmuniz@gmail.com" class="social-btn magnetic"><i class="fas fa-envelope"></i><span>E-mail</span></a>
+                            <a href="http://lattes.cnpq.br/6040082633709338" target="_blank" class="social-btn magnetic"><i class="fas fa-graduation-cap"></i><span>Lattes</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-card" id="contact-form" action="/api/contact" method="POST" data-aos="fade-left">
+                    <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off">
+                    <div class="form-header">
+                        <h3>Envie uma Mensagem</h3>
+                        <p>Responderei o mais breve possível. No deploy, o envio chega direto no meu e-mail.</p>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name"><i class="fas fa-user"></i> Nome</label>
+                            <input type="text" id="name" name="name" placeholder="Seu nome completo" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" autocomplete="email" inputmode="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject"><i class="fas fa-tag"></i> Assunto</label>
+                        <input type="text" id="subject" name="subject" placeholder="Ex: Oportunidade de projeto, Solicitação de currículo..." autocomplete="off" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message"><i class="fas fa-comment"></i> Mensagem</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block magnetic">
+                        <i class="fas fa-paper-plane"></i>
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-bracket">&lt;</span>
+                        <span class="logo-mark">JRM</span>
+                        <span class="logo-bracket">/&gt;</span>
+                    </div>
+                    <p>Transformando ideias em soluções reais através da engenharia</p>
+                    <div class="footer-social">
+                        <a href="https://linkedin.com/in/ribamarmuniz" target="_blank" class="magnetic" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/ribamarmuniz" target="_blank" class="magnetic" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="mailto:ribamarcmuniz@gmail.com" class="magnetic" aria-label="E-mail"><i class="fas fa-envelope"></i></a>
+                        <a href="http://lattes.cnpq.br/6040082633709338" target="_blank" class="magnetic" aria-label="Lattes"><i class="fas fa-graduation-cap"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="#home">Início</a></li>
+                            <li><a href="#about">Sobre</a></li>
+                            <li><a href="#projects">Projetos</a></li>
+                            <li><a href="#publications">Publicações</a></li>
+                            <li><a href="#contact">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Áreas</h4>
+                        <ul>
+                            <li><a href="#skills">Sistemas Embarcados</a></li>
+                            <li><a href="#skills">FPGA & Microeletrônica</a></li>
+                            <li><a href="#skills">IoT & Automação</a></li>
+                            <li><a href="#skills">Front-End</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li><a href="mailto:ribamarcmuniz@gmail.com">E-mail</a></li>
+                            <li><a href="https://linkedin.com/in/ribamarmuniz" target="_blank">LinkedIn</a></li>
+                            <li><a href="https://github.com/ribamarmuniz" target="_blank">GitHub</a></li>
+                            <li><a href="http://lattes.cnpq.br/6040082633709338" target="_blank">Lattes</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 José Ribamar Cerqueira Muniz. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button class="scroll-to-top magnetic" id="scroll-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- PROJECT MODAL -->
+    <div class="project-modal" id="project-modal" aria-hidden="true">
+        <div class="project-modal-backdrop" data-close-modal></div>
+        <div class="project-modal-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+            <button type="button" class="project-modal-close" data-close-modal aria-label="Fechar detalhes">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="project-modal-media">
+                <img id="project-modal-image" src="" alt="">
+            </div>
+            <div class="project-modal-body">
+                <p class="project-modal-subtitle" id="project-modal-subtitle"></p>
+                <h3 id="project-modal-title"></h3>
+                <div class="project-modal-description" id="project-modal-description"></div>
+                <div class="project-modal-tech" id="project-modal-tech"></div>
+                <div class="project-modal-note">
+                    <i class="fas fa-link"></i>
+                    Links reais de repositório e demonstração podem ser adicionados quando você enviar.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

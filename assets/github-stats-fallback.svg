@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Stats</title>
+  <desc id="desc">Resumo visual do perfil GitHub quando o card externo nao carrega.</desc>
+  <rect width="900" height="220" rx="24" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="218" rx="24" fill="none" stroke="#243244" stroke-width="2"/>
+  <text x="48" y="62" fill="#38bdf8" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800">GitHub Stats</text>
+  <text x="48" y="96" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="15">Resumo local de apresentacao</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="48" y="126" width="180" height="54" rx="16" fill="#111827" stroke="#243244"/>
+    <text x="72" y="150" fill="#e2e8f0" font-size="14" font-weight="700">Repositorios</text>
+    <text x="72" y="172" fill="#38bdf8" font-size="22" font-weight="800">Publicos</text>
+    <rect x="254" y="126" width="180" height="54" rx="16" fill="#111827" stroke="#243244"/>
+    <text x="278" y="150" fill="#e2e8f0" font-size="14" font-weight="700">Stack</text>
+    <text x="278" y="172" fill="#10b981" font-size="22" font-weight="800">Hardware + Web</text>
+    <rect x="460" y="126" width="250" height="54" rx="16" fill="#111827" stroke="#243244"/>
+    <text x="484" y="150" fill="#e2e8f0" font-size="14" font-weight="700">Perfil</text>
+    <text x="484" y="172" fill="#8b5cf6" font-size="22" font-weight="800">github.com/ribamarmuniz</text>
+  </g>
+</svg>
