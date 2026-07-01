@@ -1661,6 +1661,8 @@ textarea:focus-visible {
     border-radius: var(--radius-lg);
     overflow: hidden;
     transition: var(--transition-slow);
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card.featured {
@@ -1780,6 +1782,7 @@ textarea:focus-visible {
     display: flex;
     flex-direction: column;
     gap: 14px;
+    flex: 1;
 }
 
 .project-card.featured .project-content {
@@ -1858,6 +1861,8 @@ textarea:focus-visible {
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
 }
 
 .project-link {
@@ -1869,7 +1874,9 @@ textarea:focus-visible {
     font-size: 0.85rem;
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 6px;
+    min-height: 44px;
     transition: var(--transition);
     cursor: pointer;
 }
@@ -3815,5 +3822,297 @@ textarea:focus-visible {
         animation-iteration-count: 1 !important;
         scroll-behavior: auto !important;
         transition-duration: 0.001ms !important;
+    }
+}
+
+@media print {
+    @page {
+        margin: 14mm;
+    }
+
+    *,
+    *::before,
+    *::after {
+        background: transparent !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+        animation: none !important;
+        transition: none !important;
+        filter: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        color-adjust: exact;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    html,
+    body {
+        width: 100%;
+        min-height: auto;
+        overflow: visible !important;
+        background: #fff !important;
+        color: #111827 !important;
+        font-size: 11pt;
+        line-height: 1.45;
+    }
+
+    body {
+        padding: 0;
+        display: block !important;
+    }
+
+    body,
+    body * {
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+        background-image: none !important;
+        -webkit-background-clip: border-box !important;
+        background-clip: border-box !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        letter-spacing: normal !important;
+        word-spacing: normal !important;
+        text-shadow: none !important;
+    }
+
+    a {
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+        text-decoration: none;
+    }
+
+    img,
+    canvas,
+    svg {
+        max-width: 100% !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .preloader,
+    .skip-link,
+    .custom-cursor,
+    .cursor-follower,
+    .floating-controls,
+    .navbar,
+    .nav-toggle,
+    .hero-background,
+    .hero-visual,
+    .hero-cta,
+    .hero-social,
+    .hero-stats,
+    .project-overlay,
+    .project-links,
+    .project-filters,
+    .projects-cta,
+    .github-cta,
+    .github-graph,
+    .contact-form,
+    .contact-social,
+    .footer,
+    .scroll-to-top,
+    .notification,
+    .easter-toast,
+    .easter-color-flash,
+    .project-modal {
+        display: none !important;
+    }
+
+    [data-aos],
+    [data-aos].aos-animate {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
+
+    .section,
+    .hero,
+    .contact {
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+        padding: 8mm 0 !important;
+        min-height: auto !important;
+        page-break-inside: auto;
+        break-inside: auto;
+        background: #fff !important;
+    }
+
+    .hero {
+        padding-top: 0 !important;
+    }
+
+    .container,
+    .hero-container,
+    .contact-wrapper,
+    .footer-content {
+        width: 100% !important;
+        max-width: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        display: block !important;
+    }
+
+    .hero-content,
+    .section-header,
+    .about-content,
+    .experience-timeline,
+    .projects-grid,
+    .skills-container,
+    .github-grid,
+    .education-grid,
+    .credentials-grid,
+    .publications-grid,
+    .contact-info {
+        display: block !important;
+    }
+
+    .glass-card,
+    .timeline-card,
+    .project-card,
+    .github-card,
+    .github-stats-panel,
+    .education-card,
+    .credential-card,
+    .publication-card,
+    .info-card,
+    .cv-request-card,
+    .bento-item {
+        border: 1px solid #d1d5db !important;
+        border-radius: 0 !important;
+        padding: 10pt !important;
+        margin: 0 0 10pt !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+        background: #fff !important;
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+        line-height: 1.25 !important;
+        margin: 0 0 6pt !important;
+        page-break-after: avoid;
+        break-after: avoid;
+    }
+
+    p,
+    li,
+    span {
+        color: #374151 !important;
+        -webkit-text-fill-color: #374151 !important;
+        line-height: 1.45 !important;
+    }
+
+    .section-title,
+    .hero-title {
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+        font-size: 20pt !important;
+        line-height: 1.15 !important;
+        margin-bottom: 8pt !important;
+    }
+
+    .project-title,
+    .timeline-card h3,
+    .publication-card h3,
+    .credential-card h3,
+    .bento-item h3,
+    .info-card h4 {
+        font-size: 13pt !important;
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+    }
+
+    .hero-subtitle,
+    .section-tag,
+    .timeline-date,
+    .publication-meta,
+    .credential-meta,
+    .card-number,
+    .stat-number {
+        color: #075985 !important;
+        -webkit-text-fill-color: #075985 !important;
+    }
+
+    .section-description,
+    .hero-description,
+    .project-description,
+    .timeline-description,
+    .publication-card p,
+    .credential-card p,
+    .info-card p {
+        color: #374151 !important;
+        -webkit-text-fill-color: #374151 !important;
+    }
+
+    .project-tech,
+    .publication-tags,
+    .credential-tags,
+    .tech-stack,
+    .skill-badges,
+    .github-grid {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 8pt !important;
+    }
+
+    .stat-divider,
+    .project-image,
+    .publication-card::before,
+    .timeline-marker,
+    .timeline-line {
+        display: none !important;
+    }
+
+    .tech-badge,
+    .publication-tag,
+    .credential-tag,
+    .skill-badge {
+        border: 1px solid #d1d5db !important;
+        border-radius: 0 !important;
+        padding: 3pt 6pt !important;
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+        background: #f9fafb !important;
+    }
+
+    .language-track {
+        border: 1px solid #d1d5db !important;
+        background: #f3f4f6 !important;
+    }
+
+    .language-fill {
+        background: #111827 !important;
+    }
+
+    .profile-avatar,
+    .info-icon,
+    .bento-icon,
+    .project-icon,
+    .credential-icon,
+    .publication-icon {
+        border: 1px solid #d1d5db !important;
+        background: #f9fafb !important;
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+    }
+
+    .contact-info::before {
+        content: "Contato";
+        display: block;
+        margin: 0 0 8pt;
+        font: 700 16pt/1.2 var(--font-display);
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
     }
 }
