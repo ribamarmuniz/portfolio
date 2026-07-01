@@ -1431,7 +1431,7 @@ const ProjectModal = {
             link.addEventListener('click', (e) => {
                 if (link.getAttribute('href') === '#') {
                     e.preventDefault();
-                    Toast.show(i18n('Repositório ainda não vinculado. Envie o link depois que eu conecto aqui.', 'Repository not linked yet. Send me the link later and I will connect it here.'), 'success');
+                    Toast.show(i18n('Link não vinculado, tente ir direto do GitHub', 'Repository not linked yet. Send me the link later and I will connect it here.'), 'success');
                 }
             });
         });
